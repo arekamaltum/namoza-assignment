@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Expert Orthopaedic Consultation | Bengaluru Clinics</title>
+<style>
+  :root{
+    --navy: #10293E;
+    --navy-light: #1B3A56;
+    --teal: #1F7A6C;
+    --teal-light: #2E9C8A;
+    --sand: #F6F1E7;
+    --paper: #FCFAF5;
+    --ink: #142433;
+    --muted: #5A6B7A;
+    --gold: #C8943B;
+    --radius: 14px;
+  }
+
+  *{ box-sizing: border-box; margin:0; padding:0; }
+
+  html{ scroll-behavior: smooth; }
+
+  body{
+    font-family: 'Georgia', 'Iowan Old Style', serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .sans{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+
+  a{ color: inherit; }
+
+  /* ---------- TOP BAR ---------- */
+  .topbar{
+    background: var(--navy);
+    color: #EDE6D6;
+    padding: 10px 24px;
+    text-align: center;
+    font-size: 13px;
+    letter-spacing: 0.04em;
+  }
+  .topbar strong{ color: var(--gold); }
+
+  /* ---------- HEADER ---------- */
+  header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding: 18px 24px;
+    max-width: 1180px;
+    margin: 0 auto;
+  }
+  .logo{
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: var(--navy);
+  }
+  .logo span{ color: var(--teal); }
+  .call-link{
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    background: var(--navy);
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 999px;
+    text-decoration:none;
+    white-space:nowrap;
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    background:
+      radial-gradient(circle at 18% 20%, rgba(31,122,108,0.10), transparent 45%),
+      var(--sand);
+    border-bottom: 1px solid #E6DEC9;
+    padding: 56px 24px 64px;
+  }
+  .hero-inner{
+    max-width: 1180px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 48px;
+    align-items: start;
+  }
+  .eyebrow{
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    color: var(--teal);
+    font-weight: 700;
+    margin-bottom: 14px;
+  }
+  h1{
+    font-size: 44px;
+    line-height: 1.12;
+    color: var(--navy);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin-bottom: 18px;
+  }
+  h1 em{
+    font-style: normal;
+    color: var(--teal);
+    border-bottom: 3px solid var(--gold);
+  }
+  .subhead{
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    color: var(--muted);
+    max-width: 480px;
+    margin-bottom: 28px;
+  }
+  .subhead strong{ color: var(--navy); }
+
+  .hero-points{
+    list-style:none;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 14.5px;
+    color: var(--navy-light);
+    display:flex;
+    flex-wrap:wrap;
+    gap: 10px 22px;
+  }
+  .hero-points li{ display:flex; align-items:center; gap:8px; }
+  .hero-points li::before{
+    content:"";
+    width: 7px; height:7px;
+    border-radius:50%;
+    background: var(--teal);
+    flex-shrink:0;
+  }
+
+  /* ---------- FORM CARD ---------- */
+  .form-card{
+    background: var(--paper);
+    border: 1px solid #E6DEC9;
+    border-radius: var(--radius);
+    padding: 30px 28px 26px;
+    box-shadow: 0 18px 40px -18px rgba(16,41,62,0.25);
+    position: relative;
+  }
+  .form-card::before{
+    content:"";
+    position:absolute;
+    top:-1px; left: 28px; right: 28px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--teal), var(--gold));
+    border-radius: 0 0 6px 6px;
+  }
+  .form-title{
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 19px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 4px;
+  }
+  .form-sub{
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 13.5px;
+    color: var(--muted);
+    margin-bottom: 22px;
+  }
+  .field{ margin-bottom: 16px; }
+  .field label{
+    display:block;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--navy-light);
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .field input{
+    width: 100%;
+    padding: 13px 14px;
+    border: 1.5px solid #D8CFB6;
+    border-radius: 9px;
+    font-size: 15px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    background: #fff;
+    color: var(--ink);
+    transition: border-color .15s ease, box-shadow .15s ease;
+  }
+  .field input:focus{
+    outline: none;
+    border-color: var(--teal);
+    box-shadow: 0 0 0 3px rgba(31,122,108,0.15);
+  }
+  .field input::placeholder{ color: #A8A097; }
+
+  .submit-btn{
+    width: 100%;
+    background: var(--teal);
+    color: #fff;
+    border: none;
+    padding: 14px 16px;
+    font-size: 15.5px;
+    font-weight: 700;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    border-radius: 9px;
+    cursor: pointer;
+    margin-top: 4px;
+    transition: background .15s ease, transform .1s ease;
+  }
+  .submit-btn:hover{ background: var(--teal-light); }
+  .submit-btn:active{ transform: scale(0.98); }
+
+  .form-note{
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 11.5px;
+    color: var(--muted);
+    text-align:center;
+    margin-top: 12px;
+  }
+
+  /* Thank-you state */
+  .thank-you{
+    display:none;
+    text-align:center;
+    padding: 18px 4px 6px;
+  }
+  .thank-you .check{
+    width: 52px; height: 52px;
+    border-radius: 50%;
+    background: var(--teal);
+    color:#fff;
+    font-size: 26px;
+    display:flex; align-items:center; justify-content:center;
+    margin: 0 auto 16px;
+  }
+  .thank-you h3{
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: var(--navy);
+    font-size: 19px;
+    margin-bottom: 8px;
+  }
+  .thank-you p{
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: var(--muted);
+    font-size: 14px;
+  }
+
+  /* ---------- TRUST STRIP ---------- */
+  .trust{
+    background: var(--navy);
+    padding: 34px 24px;
+  }
+  .trust-inner{
+    max-width: 1180px;
+    margin: 0 auto;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content: space-between;
+    gap: 24px;
+  }
+  .trust-item{
+    flex: 1 1 140px;
+    text-align:center;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: #EDE6D6;
+  }
+  .trust-item .num{
+    font-family: 'Georgia', serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: #fff;
+    display:block;
+  }
+  .trust-item .stars{ color: var(--gold); font-size: 15px; letter-spacing: 1px; }
+  .trust-item .label{
+    font-size: 12.5px;
+    letter-spacing: 0.03em;
+    color: #B7C2CC;
+    margin-top: 4px;
+  }
+
+  .testimonial{
+    max-width: 560px;
+    margin: 30px auto 0;
+    text-align: center;
+    border-top: 1px solid rgba(237,230,214,0.18);
+    padding-top: 24px;
+  }
+  .testimonial-stars{ color: var(--gold); font-size: 14px; letter-spacing: 1px; }
+  .testimonial p{
+    color: #EDE6D6;
+    font-size: 15.5px;
+    font-style: italic;
+    margin: 10px 0 8px;
+    line-height: 1.5;
+  }
+  .testimonial-author{
+    color: #9FB0BC;
+    font-size: 12.5px;
+  }
+
+  /* ---------- CTA BAND ---------- */
+  .cta-band{
+    background: var(--sand);
+    padding: 54px 24px;
+    text-align: center;
+    border-top: 1px solid #E6DEC9;
+    border-bottom: 1px solid #E6DEC9;
+  }
+  .cta-band h2{
+    font-size: 28px;
+    color: var(--navy);
+    margin-bottom: 10px;
+  }
+  .cta-band p{
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: var(--muted);
+    font-size: 15px;
+    margin-bottom: 26px;
+  }
+  .cta-button{
+    display:inline-block;
+    background: var(--gold);
+    color: #1A1306;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-weight: 700;
+    font-size: 15.5px;
+    padding: 15px 36px;
+    border-radius: 999px;
+    text-decoration:none;
+    box-shadow: 0 10px 24px -10px rgba(200,148,59,0.6);
+    transition: transform .12s ease;
+  }
+  .cta-button:hover{ transform: translateY(-2px); }
+
+  /* ---------- FOOTER ---------- */
+  footer{
+    padding: 26px 24px;
+    text-align:center;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 12.5px;
+    color: var(--muted);
+    background: var(--paper);
+  }
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width: 880px){
+    .hero-inner{ grid-template-columns: 1fr; gap: 32px; }
+    h1{ font-size: 32px; }
+    .subhead{ max-width: 100%; }
+  }
+
+  @media (max-width: 480px){
+    header{ padding: 14px 18px; }
+    .logo{ font-size: 17px; }
+    .call-link{ font-size: 12.5px; padding: 8px 14px; }
+    .hero{ padding: 36px 18px 44px; }
+    h1{ font-size: 27px; }
+    .subhead{ font-size: 15px; }
+    .form-card{ padding: 24px 18px 20px; }
+    .trust-item{ flex: 1 1 45%; }
+    .cta-band h2{ font-size: 22px; }
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{ scroll-behavior: auto !important; transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+  <div class="topbar sans">📞 Same-day appointments available &nbsp;|&nbsp; <strong>9 clinics across Bengaluru</strong></div>
+
+  <header>
+    <div class="logo">Ortho<span>Now</span></div>
+    <a href="tel:+918000000000" class="call-link" onclick="window.dataLayer && window.dataLayer.push({event:'call_now_click', page:'landing', clinic:'all', button_location:'header'});">Call Now</a>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="eyebrow">For Bengaluru's Working Professionals</div>
+        <h1>Knee or Back Pain? Get an <em>Expert Orthopaedic</em> Opinion Today</h1>
+        <p class="subhead">If desk work, long commutes, or workouts have left you with knee or back pain, talk to a senior orthopaedic specialist this week. Trusted by <strong>10,000+ patients</strong> across Bengaluru — no waiting rooms, no guesswork.</p>
+        <ul class="hero-points">
+          <li>15+ senior orthopaedic specialists</li>
+          <li>9 clinic locations</li>
+          <li>4.8 average rating</li>
+          <li>Same-day consultation</li>
+        </ul>
+      </div>
+
+      <div class="form-card" id="formCard">
+        <div id="formView">
+          <div class="form-title">Book Your Consultation</div>
+          <div class="form-sub">Takes 30 seconds. Our team will call you back.</div>
+          <form id="consultForm">
+            <div class="field">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="e.g. Anita Rao" autocomplete="name" aria-label="Full Name" required>
+            </div>
+            <div class="field">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="e.g. 98765 43210" inputmode="numeric" autocomplete="tel" aria-label="Phone Number" maxlength="11" required>
+            </div>
+            <button type="submit" class="submit-btn" id="submitBtn">Book Consultation</button>
+            <div class="form-note">By submitting, you agree to be contacted by our care team.</div>
+          </form>
+        </div>
+
+        <div class="thank-you" id="thankYouView">
+          <div class="check">✓</div>
+          <h3>Thank You!</h3>
+          <p>We'll contact you shortly to confirm your consultation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="trust">
+    <div class="trust-inner">
+      <div class="trust-item">
+        <span class="stars">★★★★★</span>
+        <span class="label">4.8 Patient Rating</span>
+      </div>
+      <div class="trust-item">
+        <span class="num">9</span>
+        <span class="label">Clinics in Bengaluru</span>
+      </div>
+      <div class="trust-item">
+        <span class="num">15+</span>
+        <span class="label">Senior Orthopaedic Specialists</span>
+      </div>
+      <div class="trust-item">
+        <span class="num">10,000+</span>
+        <span class="label">Happy Patients</span>
+      </div>
+    </div>
+    <div class="testimonial sans">
+      <span class="testimonial-stars">★★★★★</span>
+      <p>"Excellent treatment. Appointment booked in less than a day."</p>
+      <span class="testimonial-author">— Ravi Kumar, Bengaluru</span>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <h2>Don't let joint or bone pain wait.</h2>
+    <p>Speak to an orthopaedic specialist this week — at a clinic close to you.</p>
+    <a href="#formCard" class="cta-button" onclick="window.dataLayer.push({event:'cta_clicked', button_location:'bottom_cta'}); document.getElementById('name').focus();">Book Consultation</a>
+  </section>
+
+  <footer>
+    © 2026 OrthoNow. All rights reserved. &nbsp;|&nbsp; This page is for demonstration purposes.
+  </footer>
+
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    document.getElementById('consultForm').addEventListener('submit', function(e){
+      e.preventDefault();
+
+      var name = document.getElementById('name').value.trim();
+      var phoneRaw = document.getElementById('phone').value.trim();
+      var phone = phoneRaw.replace(/\D/g, ""); // strip spaces, dashes, etc.
+
+      if (phone.length !== 10) {
+        alert("Please enter a valid 10-digit phone number.");
+        return;
+      }
+
+      var btn = document.getElementById('submitBtn');
+      btn.disabled = true;
+      btn.textContent = "Submitting...";
+
+      setTimeout(function () {
+        // Fire dataLayer event for GTM / GA4
+        window.dataLayer.push({
+          event: "consultation_form_submitted",
+          name: name,
+          phone: phone,
+          clinic_location: "Bengaluru",
+          source: "Google Ads Landing Page"
+        });
+        console.log("Form submitted:", { name: name, phone: phone });
+        // Swap form view for thank-you view, no page reload
+        document.getElementById('formView').style.display = 'none';
+        document.getElementById('thankYouView').style.display = 'block';
+      }, 500);
+    });
+  </script>
+
+</body>
+</html>
